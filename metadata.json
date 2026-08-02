@@ -1,0 +1,8 @@
+{
+  "name": "Remix 80s Retro Music 80年代音樂時光機",
+  "description": "80年代歐美流行音樂串流平台，包含Billboard經典榜單、歌手樂隊介紹、懷舊卡帶播放器、精選歌單、大眾最愛歌曲投票與社交分享功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
